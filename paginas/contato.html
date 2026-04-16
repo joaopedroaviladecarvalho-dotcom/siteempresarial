@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Autoflow Tech | Contato</title>
+
+  <link rel="stylesheet" href="../css/trabalho.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+ <link rel="icon" type="image/png" href="../imagens/logo emp.jpeg">
+
+</head>
+
+<body>
+
+ <!-- FAIXA AZUL -->
+<section class="faixa-azul">
+  
+  <div class="logo">
+  <img src="../imagens/logo_emp-removebg-preview.png" alt="AutoFlow Tech">
+  <span>AutoFlow Tech</span>
+</div>
+
+  <a href="../index.html" class="item">
+    <div class="icone">
+      <i class="fa-solid fa-house"></i>
+    </div>
+    <p>Home</p>
+  </a>
+
+  <a href="../paginas/sobre.html" class="item">
+    <div class="icone">
+      <i class="fa-solid fa-user"></i>
+    </div>
+    <p>Sobre</p>
+  </a>
+
+    <a href="../paginas/serviços.html" class="item">
+    <div class="icone">
+      <i class="fa-solid fa-gears"></i>
+    </div>
+    <p>Serviços</p>
+  </a>
+
+  <a href="../paginas/novidades.html" class="item">
+    <div class="icone">
+      <i class="fa-solid fa-newspaper"></i>
+    </div>
+    <p>Novidades</p>
+  </a>
+
+  <a href="../paginas/contato.html" class="item">
+    <div class="icone">
+       <i class="fa-solid fa-phone"></i>
+    </div>
+    <p>Contato</p>
+  </a>
+</section>
+
+<!-- 🔥 FUNDO COM IMAGEM -->
+<section class="hero">
+
+    <main class="conteudo">
+
+    
+      <div class="contato-box">
+
+
+        <!-- WHATSAPP -->
+        <a href="https://wa.me/5521976412073" target="_blank" class="contato-item">
+          <i class="fa-brands fa-whatsapp"></i>
+          <p>WhatsApp</p>
+        </a>
+
+        <!-- LINKEDIN -->
+        <a href="https://www.linkedin.com/in/joao-pedro-avila/" target="_blank" class="contato-item">
+          <i class="fa-brands fa-linkedin"></i>
+          <p>LinkedIn</p>
+        </a>
+
+        <!-- INSTAGRAM -->
+        <a href="https://www.instagram.com/jp.avila07" target="_blank" class="contato-item">
+          <i class="fa-brands fa-instagram"></i>
+          <p>Instagram</p>
+        </a>
+
+      </div>
+    <section class="simulador">
+
+      <!-- FORMULÁRIO -->
+      <div class="caixa-form">
+        <h2>Solicite um orçamento</h2>
+
+        <form action="../php/cadastro.php" method="post" autocomplete="on">
+          <input type="text" placeholder="Nome" name="nome" required>
+          <input type="email" placeholder="E-mail" name="email" required>
+
+          <select id="produto" name="produto" onchange="mostrarProduto()" required>
+            <option value="">Selecione um produto</option>
+            <option value="pvd">Sistema de Gestão Comercial (PVD)</option>
+            <option value="estoque">Automação de estoque</option>
+            <option value="pagamentos">Integração com pagamentos</option>
+            <option value="backup">Backup em Nuvem</option>
+            <option value="rede">Monitoramento e Segurança de Rede</option>
+            <option value="suporte">Suporte Técnico Especializado</option>
+          </select>
+
+          <textarea placeholder="Mensagem" name="mensagem"></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+
+      <div class="produto-info" id="infoProduto">
+        <h3>Detalhes do produto</h3>
+        <p>Selecione um produto para ver as informações.</p>
+      </div>
+    </section>
+  </div>
+  <script src="../js/script.js"></script>
+ 
+  </main>
+  </div>
+</body>
+
+</html>
